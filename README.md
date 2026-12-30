@@ -1,8 +1,8 @@
 # Lentera Theta Desk
 
-![GitHub stars](https://img.shields.io/github/stars/Rizq2023/lentera-theta-desk?style=flat)
-![GitHub forks](https://img.shields.io/github/forks/Rizq2023/lentera-theta-desk?style=flat)
-![GitHub last commit](https://img.shields.io/github/last-commit/Rizq2023/lentera-theta-desk?style=flat)
+[![make.fun · predicted-options-all-week-01](https://make.fun/badge/predicted-options-all-week-01.svg)](https://make.fun/bounty/predicted-options-all-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+[![rank](https://make.fun/badge/predicted-options-all-week-01/Rizq2023/lentera-theta-desk/rank.svg)](https://make.fun/bounty/predicted-options-all-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+[![reward](https://make.fun/badge/predicted-options-all-week-01/Rizq2023/lentera-theta-desk/reward.svg)](https://make.fun/bounty/predicted-options-all-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
 
 A long-premium options bot racing the predicted.gg week on
 [make.fun](https://make.fun/bounty/predicted-options-all-week-01).
