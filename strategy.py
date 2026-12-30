@@ -74,6 +74,14 @@ class Client:
                 return e.code, json.loads(e.read() or b"{}")
             except Exception:
                 return e.code, {}
+        except (TimeoutError, urllib.error.URLError):
+            # One retry on a slow read; the retry reuses the same
+            # request body, so an order keeps its idempotency tag.
+            try:
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    return resp.status, json.loads(resp.read() or b"{}")
+            except Exception:
+                return 0, {}
 
     def tag(self):
         self.counter += 1
@@ -116,7 +124,7 @@ def find_contract(client, name, spot, trend):
     """Nearest listed expiry 1-8 days out, strike at/slightly OTM."""
     increment, sigma = NAMES[name]
     kind = "C" if trend >= 0 else "P"
-    for days in range(1, 9):
+    for days in range(1, 11):
         expiry = date.today() + timedelta(days=days)
         if expiry.weekday() >= 5:
             continue
